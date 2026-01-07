@@ -1,0 +1,172 @@
+/* Style cho Header component - Hàng 1 */
+
+.header {
+  background-color: #ee4d2d;
+  color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+}
+
+/* Logo */
+.logo {
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.logo:hover {
+  opacity: 0.8;
+}
+
+.logo h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Thanh tìm kiếm */
+.search-bar {
+  flex: 1;
+  max-width: 600px;
+  display: flex;
+  gap: 0;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-button {
+  padding: 12px 20px;
+  background-color: #fb5533;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: #d73211;
+}
+
+/* Container cho các nút bên phải */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Icon giỏ hàng */
+.cart-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 8px 15px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.cart-icon:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.cart-icon-symbol {
+  font-size: 24px;
+}
+
+.cart-text {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Nút thêm sản phẩm - nằm cạnh nút quản lý, cùng style với nút quản lý */
+.add-product-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  background-color: transparent;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.add-product-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Nút preview user - xem như khách hàng */
+.preview-user-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  background-color: transparent;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.preview-user-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsive cho mobile */
+@media (max-width: 768px) {
+  .header-container {
+    flex-wrap: wrap;
+  }
+
+  .search-bar {
+    order: 3;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 10px;
+  }
+
+  .header-actions {
+    order: 2;
+    gap: 5px;
+  }
+
+  .add-product-btn,
+  .preview-user-btn {
+    font-size: 12px;
+    padding: 8px 15px;
+  }
+
+  .cart-icon {
+    padding: 6px 12px;
+  }
+}
+
